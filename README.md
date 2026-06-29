@@ -29,12 +29,4 @@ After startup, the browser opens the local page automatically (usually `http://l
 3. Check the indicators you want to display
 4. Click "Analyze Data"
 
-## 5. Project Structure
 
-```text
-app.py                  # Streamlit entry point
-src/data_fetcher.py     # AkShare data fetching and preprocessing
-src/indicators.py       # Technical indicator computation
-src/backtest.py         # MA golden-cross / death-cross backtest
-src/charting.py         # Pyecharts chart composition
-```
