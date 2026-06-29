@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.local
+
+# Cache and temporary files
+.cache/
+*.log
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# IDE
+.idea/
+.vscode/
